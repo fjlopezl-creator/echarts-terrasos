@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+</head>
+
+<body style="margin:0">
+
+<div id="chart" style="width:100%;height:100vh;"></div>
+
+<script>
+
+var chart = echarts.init(document.getElementById('chart'));
+
+option = {
+title:{
+text:'Estrutura temática dos indicadores',
+left:'center'
+},
+
+series:[{
+type:'sunburst',
+radius:['15%','90%'],
+sort:null,
+
+data:[
+
+{
+name:'Capital humano',
+children:[
+{name:'Diversidade e inclusão',value:4},
+{name:'Saúde e segurança',value:5},
+{name:'Salários e benefícios',value:4},
+{name:'Renda e endividamento',value:14},
+{name:'Capacitação e educação',value:8}
+]
+},
+
+{
+name:'Capital social',
+children:[
+{name:'Fortalecimento comunitário',value:7},
+{name:'Tributos e infraestrutura',value:3},
+{name:'Distribuição de benefícios',value:3},
+{name:'Regularização fundiária',value:5}
+]
+}
+
+]
+
+}];
+
+chart.setOption(option);
+
+</script>
+
+</body>
+</html>
